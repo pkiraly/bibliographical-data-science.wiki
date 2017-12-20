@@ -58,3 +58,15 @@ Welcome to the bibliographical-data-science wiki!
 | /title (String) | 179 486 | 417 816 | 0 |
 | /volume (String) | 67491 | 103 699 | 0 |
 | /year (String) | 140149 | 137 469 | 0 |
+
+# Checking Crossref for DOI:
+
+## via browser:
+
+http://search.crossref.org/dois?q=[doi]
+
+## via API:
+```
+curl -i -H "Accept: application/rdf+xml" http://data.crossref.org/[doi]
+```
+
